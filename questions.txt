@@ -1,0 +1,121 @@
+20
+Which data type is used to store whole numbers in C?
+int
+float
+char
+double
+A
+Which header file is required for printf()?
+math.h
+stdio.h
+stdlib.h
+string.h
+B
+Which operator gives the address of a variable?
+*
+&
+%
+&&
+B
+Which loop always executes at least once?
+for
+while
+do-while
+foreach
+C
+Which operator is used for equality comparison?
+=
+==
+!=
+===
+B
+Which symbol is used to include a header file?
+@
+!
+#
+$
+C
+Which function is used to allocate memory dynamically?
+malloc()
+new()
+create()
+allocmem()
+A
+Which function frees dynamically allocated memory?
+delete()
+free()
+clear()
+release()
+B
+Which keyword is used to define a structure?
+struct
+structure
+record
+object
+A
+Which function is used to read a string safely?
+gets
+scanf
+fgets
+readline
+C
+Which variable type stores TRUE or FALSE (in C style)?
+float
+int (0 or 1)
+bool
+char
+B
+Which operator is used for modulus (remainder)?
+==
+%%
+%
+#%
+C
+Which operator is used for increment?
++
++=
+++
++1
+C
+Which library is required for strlen()?
+stdio.h
+ctype.h
+string.h
+stdlib.h
+C
+What does sizeof return?
+address
+size in bits
+size in bytes
+type
+C
+Which memory area stores local variables?
+heap
+stack
+ROM
+cache
+B
+Which memory area stores malloc allocated memory?
+stack
+heap
+ROM
+register
+B
+Which function closes a file?
+fileclose()
+endfile()
+fclose()
+closeit()
+C
+What is a pointer?
+variable storing address
+variable storing number
+loop variable
+array
+A
+Which format specifier is used for integers?
+%s
+%d
+%f
+%c
+B
